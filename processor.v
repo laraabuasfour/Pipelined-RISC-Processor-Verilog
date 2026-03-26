@@ -1,8 +1,3 @@
-							   // Lara Abu Asfour 1221484
-// Tasneem Shelleh 1220439 
-// Woroud Hamayel 1220357
-//--------------------------------------------------------------
-
 // Regester file
 
 module reg_file (
@@ -340,19 +335,19 @@ module data_memory (
     reg [31:0] memory [0:65535];	 // 64K word-addressable memory
 
     initial begin
-    // Letís fill some test data at specific addresses
+    // Let¬ís fill some test data at specific addresses
 
-    memory[0]  = 32'hAAAAAAAA; // „Ã—œ »Ì«‰«  „—Ã⁄Ì…
+    memory[0]  = 32'hAAAAAAAA; // √£√å√ë√è √à√≠√á√§√á√ä √£√ë√å√ö√≠√â
     memory[1]  = 32'hBBBBBBBB;
-    memory[2]  = 32'h00000011; // ? Â–Â  ı” Œœ„ ›Ì LDW R1 ? [R10 + 2]
-    memory[3]  = 32'h00000022; // ? ··Ã“¡ «·À«‰Ì „‰ LDW (R1+1)
+    memory[2]  = 32'h00000011; // ? √•√ê√• √ä√µ√ì√ä√é√è√£ √ù√≠ LDW R1 ? [R10 + 2]
+    memory[3]  = 32'h00000022; // ? √°√°√å√í√Å √á√°√ã√á√§√≠ √£√§ LDW (R1+1)
 
     memory[4]  = 32'h00000033; // ? SDW R1 ? [R10 + 4]
     memory[5]  = 32'h00000044; // ? SDW R2 ? [R10 + 5]
 
-    memory[10] = 32'h000000AA; // Ì„ﬂ‰ Ê÷⁄ ﬁÌ„… ·‹ R10 ? base register 
-	memory[11] = 32'h00000099; //  √ﬂÌœ ﬂ «»… LDW R1 ? »⁄œ  ‰›Ì– LDW —«ﬁ» «·ﬁÌ„…
-memory[12] = 32'h00000088; //  √ﬂÌœ ﬂ «»… R1+1 ? „‰ LDW
+    memory[10] = 32'h000000AA; // √≠√£√ü√§ √¶√ñ√ö √û√≠√£√â √°√ú R10 ? base register 
+	memory[11] = 32'h00000099; // √ä√É√ü√≠√è √ü√ä√á√à√â LDW R1 ? √à√ö√è √ä√§√ù√≠√ê LDW √ë√á√û√à √á√°√û√≠√£√â
+memory[12] = 32'h00000088; // √ä√É√ü√≠√è √ü√ä√á√à√â R1+1 ? √£√§ LDW
 
 end
 
